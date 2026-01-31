@@ -1,0 +1,75 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\m_y_a\\Desktop\\WuzzGunBlocker\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E1B6C9A6-9F72-4F27-9F14-9CE78A8D3E1A}|WuzzGunBlocker\\WuzzGunBlocker.csproj|c:\\users\\m_y_a\\desktop\\wuzzgunblocker\\wuzzgunblocker\\wuzzgunblocker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1B6C9A6-9F72-4F27-9F14-9CE78A8D3E1A}|WuzzGunBlocker\\WuzzGunBlocker.csproj|solutionrelative:wuzzgunblocker\\wuzzgunblocker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1B6C9A6-9F72-4F27-9F14-9CE78A8D3E1A}|WuzzGunBlocker\\WuzzGunBlocker.csproj|c:\\users\\m_y_a\\desktop\\wuzzgunblocker\\wuzzgunblocker\\services\\warningnotifier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1B6C9A6-9F72-4F27-9F14-9CE78A8D3E1A}|WuzzGunBlocker\\WuzzGunBlocker.csproj|solutionrelative:wuzzgunblocker\\services\\warningnotifier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1B6C9A6-9F72-4F27-9F14-9CE78A8D3E1A}|WuzzGunBlocker\\WuzzGunBlocker.csproj|c:\\users\\m_y_a\\desktop\\wuzzgunblocker\\wuzzgunblocker\\wuzzgunblockerconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1B6C9A6-9F72-4F27-9F14-9CE78A8D3E1A}|WuzzGunBlocker\\WuzzGunBlocker.csproj|solutionrelative:wuzzgunblocker\\wuzzgunblockerconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WuzzGunBlocker.cs",
+              "DocumentMoniker": "C:\\Users\\m_y_a\\Desktop\\WuzzGunBlocker\\WuzzGunBlocker\\WuzzGunBlocker.cs",
+              "RelativeDocumentMoniker": "WuzzGunBlocker\\WuzzGunBlocker.cs",
+              "ToolTip": "C:\\Users\\m_y_a\\Desktop\\WuzzGunBlocker\\WuzzGunBlocker\\WuzzGunBlocker.cs",
+              "RelativeToolTip": "WuzzGunBlocker\\WuzzGunBlocker.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAA5wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-25T03:53:12.669Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "WarningNotifier.cs",
+              "DocumentMoniker": "C:\\Users\\m_y_a\\Desktop\\WuzzGunBlocker\\WuzzGunBlocker\\Services\\WarningNotifier.cs",
+              "RelativeDocumentMoniker": "WuzzGunBlocker\\Services\\WarningNotifier.cs",
+              "ToolTip": "C:\\Users\\m_y_a\\Desktop\\WuzzGunBlocker\\WuzzGunBlocker\\Services\\WarningNotifier.cs",
+              "RelativeToolTip": "WuzzGunBlocker\\Services\\WarningNotifier.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAowBcAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-25T03:52:57.704Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "WuzzGunBlockerConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\m_y_a\\Desktop\\WuzzGunBlocker\\WuzzGunBlocker\\WuzzGunBlockerConfiguration.cs",
+              "RelativeDocumentMoniker": "WuzzGunBlocker\\WuzzGunBlockerConfiguration.cs",
+              "ToolTip": "C:\\Users\\m_y_a\\Desktop\\WuzzGunBlocker\\WuzzGunBlocker\\WuzzGunBlockerConfiguration.cs",
+              "RelativeToolTip": "WuzzGunBlocker\\WuzzGunBlockerConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-25T03:52:22.312Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
